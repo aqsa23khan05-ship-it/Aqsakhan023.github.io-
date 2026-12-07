@@ -1,0 +1,6 @@
+{
+  "name": "The Bakers Factory — Jhansi",
+  "description": "Custom cakes, authentic North Indian plates, chilled soft drinks, and classic candies on Station Road, Civil Lines, Jhansi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
